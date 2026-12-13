@@ -27,35 +27,35 @@
 
 ---
 
-### Featured Project — [WiFiLens](https://github.com/MoraesR/WiFiLens)
+### Featured Projects
+
 <p>
   <a href="https://github.com/MoraesR/WiFiLens">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MoraesR&repo=WiFiLens&theme=transparent&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="WiFiLens" />
-</a>
-
-<a  href="https://github.com/MoraesR/RF_shielding_box_Wifi_Test"
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MoraesR&repo=WiFiLens&theme=transparent&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="Digital Twin" />
-</a>
-
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MoraesR&repo=WiFiLens&theme=transparent&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="WiFiLens" />
+  </a>
+  <a href="https://github.com/MoraesR/RF_shielding_box_Wifi_Test">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MoraesR&repo=RF_shielding_box_Wifi_Test&theme=transparent&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="RF Shielding Box Digital Twin" />
+  </a>
 </p>
 
+**[WiFiLens](https://github.com/MoraesR/WiFiLens)** — Android Wi-Fi QA Telemetry App
+- **What it does:** Dual-mode Android app — **SDK Mode** (no root) and **Engineering Mode** (Python ADB WebSocket bridge, `libiperf` NDK, `tshark`/`nmap`) replacing raw `adb logcat`/PCAP inspection with a real-time timeline and CSV/JSON export.
+- **How AI assisted:** Spec-driven development — I defined Wi-Fi QA requirements (`RF-01..RF-32`), architecture, backlog (`E0–E10`), and device validation; AI accelerated the multi-module Kotlin, Jetpack Compose, and NDK implementation via `SPECIFICATION.md`, `BACKLOG.md`, and `CLAUDE.md`.
 
-- **Problem:** Wi-Fi QA telemetry is normally buried in raw `adb logcat` output and PCAP files.
-- **Solution:** Dual-mode Android app — **SDK Mode** (no root) and **Engineering Mode** (Python ADB WebSocket bridge, `libiperf` NDK, `tshark`/`nmap`) with a real-time timeline and CSV/JSON export.
-- **How AI assisted:**
-  - **Spec & validation (mine):** Wi-Fi QA requirements (`RF-01..RF-32`), dual-mode architecture, backlog (`E0–E10`), and testing on real devices.
-  - **Code generation (AI-assisted):** Multi-module Kotlin, Jetpack Compose, and NDK implementation guided by `SPECIFICATION.md`, `BACKLOG.md`, and `CLAUDE.md` — enabling a QA/Python engineer to ship a native Android test tool.
+**[RF Shielding Box — Digital Twin](https://github.com/MoraesR/RF_shielding_box_Wifi_Test)** — Thermo-RF Wi-Fi KPI Bench Simulation
+- **What it does:** Interactive 3D digital twin (Unreal Engine 5.5 / C++) of a Wi-Fi KPI test bench modeling thermal throttling (`ThermalHAL`), near-field saturation, USB 3.0 EMI, RvR sweeps, A/B bench comparisons, and 1 Hz CSV telemetry export for ML analysis.
+- **How AI assisted:** Used AI to assist with Unreal Engine C++ architecture and simulation code while I defined the RF/thermal bench physics, test presets, and invariant checks.
 
 ---
 
 ### Other Repositories
 
 <p>
-  <a href="https://github.com/MoraesR/RF_shielding_box_Wifi_Test">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MoraesR&repo=RF_shielding_box_Wifi_Test&theme=transparent&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="RF_shielding_box_Wifi_Test" />
-  </a>
   <a href="https://github.com/MoraesR/drone-target-detector">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=MoraesR&repo=drone-target-detector&theme=transparent&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="drone-target-detector" />
+  </a>
+  <a href="https://github.com/MoraesR/Python_CD">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MoraesR&repo=Python_CD&theme=transparent&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="Python_CD" />
   </a>
 </p>
 
