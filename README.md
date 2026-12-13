@@ -32,6 +32,7 @@
 <a href="https://github.com/MoraesR/WiFiLens">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=MoraesR&repo=WiFiLens&theme=transparent&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="WiFiLens" />
 </a>
+<a  href="https://github.com/MoraesR/RF_shielding_box_Wifi_Test"
 
 - **Problem:** Wi-Fi QA telemetry is normally buried in raw `adb logcat` output and PCAP files.
 - **Solution:** Dual-mode Android app — **SDK Mode** (no root) and **Engineering Mode** (Python ADB WebSocket bridge, `libiperf` NDK, `tshark`/`nmap`) with a real-time timeline and CSV/JSON export.
