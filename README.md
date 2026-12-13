@@ -33,7 +33,9 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=MoraesR&repo=WiFiLens&theme=transparent&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="WiFiLens" />
 </a>
 
-<a  href="https://github.com/MoraesR/RF_shielding_box_Wifi_Test"</a>
+<a  href="https://github.com/MoraesR/RF_shielding_box_Wifi_Test"
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MoraesR&repo=WiFiLens&theme=transparent&border_color=30363d&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="Digital Twin" />
+</a>
 
 </p>
 
